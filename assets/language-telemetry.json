@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30 UTC",
+  "updated_utc": "2026-12-15 UTC",
   "owner": "munnamihir",
   "repositories": [
     "cryptoscan-pqc",
@@ -15,11 +15,11 @@
     "Saas-radar"
   ],
   "raw_language_bytes": {
-    "Python": 1673189,
+    "Python": 1868634,
     "TypeScript": 956647,
     "JavaScript": 372196,
+    "HTML": 327173,
     "CSS": 299325,
-    "HTML": 207541,
     "Shell": 93763,
     "Dockerfile": 4030,
     "PLpgSQL": 3260,
@@ -29,5 +29,5 @@
     "Makefile": 156,
     "Procfile": 66
   },
-  "total_language_bytes": 3611281
+  "total_language_bytes": 3926358
 }
