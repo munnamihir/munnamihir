@@ -29,6 +29,8 @@ I'm **interested in full-time engineering opportunities**, meaningful research a
 
 ## Selected engineering work
 
+<div align="center"><img src="./assets/project-showcase.svg" width="100%" alt="Four featured engineering project showcase panels: CryptoScan-PQC security tooling, VOXA evidence research, Aplomb safety validation and FleetMind reliability research." /></div>
+
 *Start here if you're evaluating my technical depth. These are linked projects and experiments, not claims of enterprise certification or production deployment.*
 
 | Project | Engineering problem | Explore |
@@ -52,6 +54,8 @@ I'm **interested in full-time engineering opportunities**, meaningful research a
 </details>
 
 ## An engineering principle I keep coming back to
+
+<div align="center"><img src="./assets/engineering-principles.svg" width="100%" alt="Evidence over assumptions; explicit boundaries; reproducible validation." /></div>
 
 > **A finding is not a verified fact. A successful test is not a deployment guarantee. A confident claim needs traceable evidence.**
 
